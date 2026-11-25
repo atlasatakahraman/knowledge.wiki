@@ -7,7 +7,7 @@ Empieza por el [README](https://github.com/atlasatakahraman/knowledge/blob/main/
 ### Usarlo
 
 - [Instalación](https://github.com/atlasatakahraman/knowledge/blob/main/docs/install.md): compila el binario y deja que planifique el resto.
-- [Comandos](https://github.com/atlasatakahraman/knowledge/blob/main/docs/verbs.md): cada comando, con su salida real.
+- [Comandos](Commands-es): cada comando, cuándo usarlo y por qué. Cada flag, con su salida real: [Verbs](https://github.com/atlasatakahraman/knowledge/blob/main/docs/verbs.md).
 - [Actualización](https://github.com/atlasatakahraman/knowledge/blob/main/docs/update.md): nada se actualiza solo; compruebas cuando tú decides.
 - [Solución de problemas](https://github.com/atlasatakahraman/knowledge/blob/main/docs/troubleshooting.md): empieza con `knowledge doctor --pretty`.
 - [Desinstalación](https://github.com/atlasatakahraman/knowledge/blob/main/docs/remove.md): deshaz la instalación paso a paso.

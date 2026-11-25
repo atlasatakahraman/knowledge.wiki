@@ -1,1 +1,1 @@
-This wiki only links into [docs/](https://github.com/atlasatakahraman/knowledge/tree/main/docs). To fix a page, [open a documentation issue](https://github.com/atlasatakahraman/knowledge/issues/new?template=docs.yml).
+This wiki links into [docs/](https://github.com/atlasatakahraman/knowledge/tree/main/docs), and its Commands pages are the README's table; the full reference lives in docs/. To fix a page, [open a documentation issue](https://github.com/atlasatakahraman/knowledge/issues/new?template=docs.yml).

@@ -7,7 +7,7 @@ um commit revisado. Esta wiki apenas aponta para ela. Os documentos estão em in
 ### Usar
 
 - [Instalação](https://github.com/atlasatakahraman/knowledge/blob/main/docs/install.md): compile o binário e deixe que ele planeje o resto.
-- [Comandos](https://github.com/atlasatakahraman/knowledge/blob/main/docs/verbs.md): cada comando, com a saída real.
+- [Comandos](Commands-pt): cada comando, quando usá-lo e por quê. Cada flag, com a saída real: [Verbs](https://github.com/atlasatakahraman/knowledge/blob/main/docs/verbs.md).
 - [Atualização](https://github.com/atlasatakahraman/knowledge/blob/main/docs/update.md): nada se atualiza sozinho; você verifica quando quiser.
 - [Solução de problemas](https://github.com/atlasatakahraman/knowledge/blob/main/docs/troubleshooting.md): comece com `knowledge doctor --pretty`.
 - [Remoção](https://github.com/atlasatakahraman/knowledge/blob/main/docs/remove.md): desfaça a instalação passo a passo.

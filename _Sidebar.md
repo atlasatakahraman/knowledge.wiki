@@ -5,4 +5,5 @@
 [Français](Home-fr)<br>
 [Deutsch](Home-de)
 
+**[Commands](Commands)**<br>
 **[Docs on main](https://github.com/atlasatakahraman/knowledge/tree/main/docs)**

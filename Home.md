@@ -7,7 +7,7 @@ to it is a reviewed commit. This wiki only points into it. Start with the
 ### Use it
 
 - [Install](https://github.com/atlasatakahraman/knowledge/blob/main/docs/install.md): build the binary, then let it plan the rest.
-- [Verbs](https://github.com/atlasatakahraman/knowledge/blob/main/docs/verbs.md): every command, with real output.
+- [Commands](Commands): every command, when to use it and why. Every flag, with real output: [Verbs](https://github.com/atlasatakahraman/knowledge/blob/main/docs/verbs.md).
 - [Update](https://github.com/atlasatakahraman/knowledge/blob/main/docs/update.md): nothing updates on its own; check when you choose.
 - [Troubleshooting](https://github.com/atlasatakahraman/knowledge/blob/main/docs/troubleshooting.md): start with `knowledge doctor --pretty`.
 - [Remove](https://github.com/atlasatakahraman/knowledge/blob/main/docs/remove.md): undo the setup, step by step.

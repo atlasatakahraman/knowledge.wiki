@@ -7,7 +7,7 @@ Commencez par le [README](https://github.com/atlasatakahraman/knowledge/blob/mai
 ### L'utiliser
 
 - [Installation](https://github.com/atlasatakahraman/knowledge/blob/main/docs/install.md) : compilez le binaire, puis laissez-le planifier le reste.
-- [Commandes](https://github.com/atlasatakahraman/knowledge/blob/main/docs/verbs.md) : chaque commande, avec sa sortie réelle.
+- [Commandes](Commands-fr) : chaque commande, quand l'utiliser et pourquoi. Chaque flag, avec sa sortie réelle : [Verbs](https://github.com/atlasatakahraman/knowledge/blob/main/docs/verbs.md).
 - [Mise à jour](https://github.com/atlasatakahraman/knowledge/blob/main/docs/update.md) : rien ne se met à jour tout seul ; vous vérifiez quand vous le décidez.
 - [Dépannage](https://github.com/atlasatakahraman/knowledge/blob/main/docs/troubleshooting.md) : commencez par `knowledge doctor --pretty`.
 - [Désinstallation](https://github.com/atlasatakahraman/knowledge/blob/main/docs/remove.md) : annulez l'installation étape par étape.

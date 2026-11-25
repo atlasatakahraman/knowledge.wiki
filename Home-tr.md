@@ -7,7 +7,7 @@ commit olur. Bu wiki yalnızca oraya yönlendirir. Belgeler İngilizcedir. Başl
 ### Kullanmak
 
 - [Kurulum](https://github.com/atlasatakahraman/knowledge/blob/main/docs/install.md): binary'yi derleyin, gerisini o planlasın.
-- [Komutlar](https://github.com/atlasatakahraman/knowledge/blob/main/docs/verbs.md): her komut, gerçek çıktısıyla.
+- [Komutlar](Commands-tr): her komut, ne zaman ve neden kullanılacağı. Her flag, gerçek çıktısıyla: [Verbs](https://github.com/atlasatakahraman/knowledge/blob/main/docs/verbs.md).
 - [Güncelleme](https://github.com/atlasatakahraman/knowledge/blob/main/docs/update.md): hiçbir şey kendiliğinden güncellenmez; ne zaman bakacağınıza siz karar verirsiniz.
 - [Sorun giderme](https://github.com/atlasatakahraman/knowledge/blob/main/docs/troubleshooting.md): `knowledge doctor --pretty` ile başlayın.
 - [Kaldırma](https://github.com/atlasatakahraman/knowledge/blob/main/docs/remove.md): kurulumu adım adım geri alın.

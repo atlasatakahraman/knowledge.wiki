@@ -7,7 +7,7 @@ Englisch. Beginnen Sie mit der [README](https://github.com/atlasatakahraman/know
 ### Benutzen
 
 - [Installation](https://github.com/atlasatakahraman/knowledge/blob/main/docs/install.md): das Binary bauen und den Rest von ihm planen lassen.
-- [Befehle](https://github.com/atlasatakahraman/knowledge/blob/main/docs/verbs.md): jeder Befehl, mit echter Ausgabe.
+- [Befehle](Commands-de): jeder Befehl, wann und warum man ihn nutzt. Jedes Flag, mit echter Ausgabe: [Verbs](https://github.com/atlasatakahraman/knowledge/blob/main/docs/verbs.md).
 - [Aktualisieren](https://github.com/atlasatakahraman/knowledge/blob/main/docs/update.md): nichts aktualisiert sich von selbst; Sie prüfen, wann Sie wollen.
 - [Fehlerbehebung](https://github.com/atlasatakahraman/knowledge/blob/main/docs/troubleshooting.md): mit `knowledge doctor --pretty` beginnen.
 - [Entfernen](https://github.com/atlasatakahraman/knowledge/blob/main/docs/remove.md): die Einrichtung Schritt für Schritt rückgängig machen.
