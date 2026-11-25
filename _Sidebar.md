@@ -5,4 +5,4 @@
 [Français](Home-fr)<br>
 [Deutsch](Home-de)
 
-**[Docs on main](https://github.com/atlasatakahraman/knowledge-skeleton/tree/main/docs)**
+**[Docs on main](https://github.com/atlasatakahraman/knowledge/tree/main/docs)**
