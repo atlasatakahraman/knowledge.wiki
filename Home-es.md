@@ -2,7 +2,7 @@
 
 La documentación del motor vive en el repositorio, junto al código que describe, así que cada
 cambio es un commit revisado. Esta wiki solo apunta hacia ella. Los documentos están en inglés.
-Empieza por el [README](https://github.com/atlasatakahraman/knowledge/blob/main/README.es.md).
+Empieza por el [README](https://github.com/atlasatakahraman/knowledge/blob/main/i18n/README.es.md).
 
 ### Usarlo
 

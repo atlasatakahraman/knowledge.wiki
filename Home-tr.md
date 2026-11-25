@@ -2,7 +2,7 @@
 
 Motorun belgeleri, anlattığı kodun yanında, depoda durur; böylece her değişikliği incelenmiş bir
 commit olur. Bu wiki yalnızca oraya yönlendirir. Belgeler İngilizcedir. Başlangıç:
-[README](https://github.com/atlasatakahraman/knowledge/blob/main/README.tr.md).
+[README](https://github.com/atlasatakahraman/knowledge/blob/main/i18n/README.tr.md).
 
 ### Kullanmak
 

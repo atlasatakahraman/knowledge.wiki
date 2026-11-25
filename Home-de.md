@@ -2,7 +2,7 @@
 
 Die Dokumentation der Engine liegt im Repository, neben dem Code, den sie beschreibt, damit jede
 Änderung ein geprüfter Commit ist. Dieses Wiki verweist nur dorthin. Die Dokumente sind auf
-Englisch. Beginnen Sie mit der [README](https://github.com/atlasatakahraman/knowledge/blob/main/README.de.md).
+Englisch. Beginnen Sie mit der [README](https://github.com/atlasatakahraman/knowledge/blob/main/i18n/README.de.md).
 
 ### Benutzen
 
