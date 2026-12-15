@@ -1,36 +1,36 @@
 [English](Commands) · **Türkçe** · [Español](Commands-es) · [Português](Commands-pt) · [Français](Commands-fr) · [Deutsch](Commands-de)
 
-Her komut tek bir binary'nin, `knowledge`'ın bir verb'üdür. `knowledge <verb> --help` verb'ün
-kullanımını, ne zaman ve neden kullanılacağını yazar ve hiçbir şey çalıştırmaz. Her flag, gerçek
-çıktıyla: [docs/verbs.md](https://github.com/atlasatakahraman/knowledge/blob/main/docs/verbs.md).
+Hepsi tek bir binary'nin, `knowledge`'ın komutlarıdır. `knowledge <verb> --help` komutun nasıl, ne zaman
+ve neden kullanıldığını yazar, başka bir şey yapmaz. Bütün seçenekler, gerçek çıktılarıyla:
+[docs/verbs.md](https://github.com/atlasatakahraman/knowledge/blob/main/docs/verbs.md).
 Bu sayfa README'nin Komutlar tablosudur; bir değişiklik önce repoya girer.
 
 | Komut | Ne zaman | Neden |
 |---|---|---|
-| `find <query>` | vault'un X hakkında ne dediğini istiyorsun ve MOC'lar cevap vermedi; `--captures`, `--repo` ve `--code` saklanan çıktıda, repo docs'unda ve sembollerde arar | tek çağrı notu ve eşleşen pasajı döndürür, context'e dosya okunmaz |
-| `graph <note> [<note>]` | iki notun nasıl bağlandığını ya da bir sembolü neyin kullandığını (`--code`) istiyorsun | index'ten ~25 ms, hiçbir dosya okunmaz |
-| `grep <regex> [<path>]` | bir checkout'ta ya da klasörde metin arıyorsun; `--glob`, `--context`, `--count`, `--files` ve `--json` sonucu biçimler | checkout'un takip edilen dosyaları, yani `target/` ve `node_modules/` yok; en çok 200 satır, dışarıda bıraktığını söyler |
-| `files <glob> [<path>]` | adı eşleşen dosyaları istiyorsun; `--size` ve `--mtime` birer sütun ekler | `grep`'in aradığı dosyaların aynısı, sıralı, git başlatılmadan |
-| `size [<path>]` | bir klasörün ne kadar yer tuttuğunu ya da dosyaların kaç satır olduğunu merak ediyorsun; `--each` her yol için bir satır verir, `--bytes` satır saymayı atlar | `grep`'in aradığı dosyaların bayt, dosya ve satır sayısı, toplamda `target/` yok |
-| `time -- <program>` | bir komutun ne kadar sürdüğünü merak ediyorsun; `--vs <program>` ikincisini sırayla ölçer | komut 11 kez çalışır ve doğrudan başlatılır, shell'in eklediği süre olmadan |
-| `keep <label> --q <query>` | bir komutun çıktısı ~2.000 karakteri aşıyor ve bir kısmı lazım | context'e yalnızca eşleşen bölümler gelir; gerisi aranabilir kalır |
-| `fetch <url> --q <query>` | adresini bildiğin bir sayfayı okuyorsun | sorguna göre kesilmiş Markdown; özel adresler reddedilir |
-| `code index` · `code duplicate` | bütün code map'leri bir kerede güncelliyorsun ya da bir monorepo commit'inde kopya arıyorsun | sembol cevapları sıfır token; kopya, bakımı iki ayrı şey olmadan yakalanır |
-| `index` | notlar bir session dışında değişti ya da `find` var olduğunu bildiğin bir notu bulamıyor | her okuyucu bu index'i kullanır; eski bir satır eski pasajla cevap verir |
-| `inject <text>` | bir prompt yanlış notları getirdi | prompt hook'unun kendi yolu, elle çalıştırılır |
-| `events <transcript>` | geçmiş bir session'ın neye karar verdiğine bakıyorsun | megabaytlık transcript yerine yalnızca önemli turlar |
-| `note log` · `note decision` | harness'ın hook çalıştırmıyor ya da capture bir kararı kaçırdı | hook'ların yaptığı yazmanın aynısı |
-| `ledger list` · `ledger promote` | session başlangıcı bekleyen kararlar olduğunu söylüyor | ham bir capture karar kaydına dönüşür ya da elenir |
-| `doctor` | önce, bir şey ters göründüğünde; setup'tan ya da bir güncellemeden sonra | hangi parçanın sessizleştiğini söyleyen tek yer |
-| `rules lock` · `check` · `guard add` | Hard-Rules'u düzenledin, rules kontrolü düştü ya da bir kural zorlanmalı | dosyadaki kural tavsiyedir; her tool çağrısındaki guard zorlamadır |
-| `setup --plan` · `--apply <id>` | yeni bir makine ya da harness, bir güncelleme, bir kural değişikliği | planı okumadan hiçbir şey yazılmaz |
-| `update --plan` | yeni bir sürümü kontrol etmeyi sen seçiyorsun | telemetri yok, otomatik güncelleme yok |
-| `config [<key>]` | bir script'e vault yolu lazım ya da bir hook yanlış klasörü kullanıyor | makine başına tek kaynak, gömülü yol yok |
-| `records` | doctor'ın `auth` kontrolü başarısız bir çalıştırma gösteriyor; yoksa hook'lar çalıştırır | kayıtlar diğer makinene ulaşır; kendi commit'lerin senin onayını bekler |
-| `flush` · `compile` | flush canary'si öttü ya da bir gün kaçtı; ikisini de hook'lar çalıştırır | hiç flush edilmeyen session hiç hatırlanmaz |
-| `post-bash --backfill <since>` | ajansız bir terminalde commit attın | her commit'in neden-gövdesi vault'a düşer |
-| `hubs` | yeni bir not henüz `00-MOC-Root`'tan erişilemiyor | hub'lar klasörlerden yazılır, asla elle değil |
-| `usage` | bir ayın maliyetini proje ya da 5 saatlik pencere bazında istiyorsun | yerel transcript'lerden okunur, hiçbir yere gönderilmez |
-| `mcp` | bir uygulama MCP konuşuyor ama hook çalıştırmıyor; `setup` onu kaydeder | shell'i olmayan uygulamalar için aynı index ve code map |
-| `hook <event>` | elle değil: `setup` her harness'ı ona bağlar | tek binary her harness'ı aynı vault üzerinde çalıştırır |
-| `--version` | kurulumdan ya da güncellemeden sonra, bir hata raporunda | aramanın (SQLite FTS5) çalışıp çalışmadığını söyler |
+| `find <query>` | vault'ta bir konuda ne yazdığını arıyorsun ve MOC'larda bulamadın; `--captures`, `--repo` ve `--code` saklanan çıktılarda, repo dokümanlarında ve sembollerde arar | tek komut notu ve ilgili parçayı getirir, dosyaları baştan sona okumak gerekmez |
+| `graph <note> [<note>]` | iki notun nasıl bağlandığını ya da bir sembolün nerelerde kullanıldığını (`--code`) merak ediyorsun | index'ten ~25 ms'de gelir, hiçbir dosya okunmaz |
+| `grep <regex> [<path>]` | bir checkout'ta ya da klasörde metin arıyorsun; sonucu `--glob`, `--context`, `--count`, `--files` ve `--json` ile biçimlersin | yalnızca git'in takip ettiği dosyalara bakar, yani `target/` ve `node_modules/` karışmaz; en fazla 200 satır yazar, dışarıda kalanı da söyler |
+| `files <glob> [<path>]` | adı bir kalıba uyan dosyaları arıyorsun; `--size` ve `--mtime` birer sütun ekler | `grep` hangi dosyalara bakıyorsa onlar, sıralı, üstelik git'i başlatmadan |
+| `size [<path>]` | bir klasörün boyutunu ya da dosyaların kaç satır olduğunu merak ediyorsun; `--each` her yola bir satır verir, `--bytes` satır saymayı atlar | `grep`'in baktığı dosyaların bayt, dosya ve satır sayısı, `target/` toplama girmez |
+| `time -- <program>` | bir komutun ne kadar sürdüğünü merak ediyorsun; `--vs <program>` ikinci bir komutu onunla dönüşümlü ölçer | komutu 11 kere, doğrudan çalıştırır, yani shell'in eklediği süre karışmaz |
+| `keep <label> --q <query>` | bir komutun çıktısı ~2.000 karakterden uzun ve sana bir kısmı lazım | context'e yalnızca ilgili bölümler girer, gerisi sonradan aranabilir |
+| `fetch <url> --q <query>` | adresini bildiğin bir sayfayı okuyacaksın | sayfanın sorunla ilgili kısmı Markdown olarak gelir; özel ağ adresleri reddedilir |
+| `code index` · `code duplicate` | bütün kod haritalarını tek seferde güncelleyeceksin ya da bir monorepo commit'inde kopya kod arıyorsun | semboller sıfır token'la bulunur; kopya, iki ayrı yerde bakım istemeden yakalanır |
+| `index` | notlar oturum dışında değişti ya da `find`, var olduğunu bildiğin bir notu bulamıyor | bütün aramalar bu index'i kullanır, eski kalan satır eski metni getirir |
+| `inject <text>` | bir prompt'a alakasız notlar geldi | prompt hook'unun yaptığının aynısını elle çalıştırır |
+| `events <transcript>` | eski bir oturumda neye karar verildiğine bakıyorsun | megabaytlarca transcript yerine yalnızca önemli kısımlar gelir |
+| `note log` · `note decision` | aracın hook çalıştırmıyor ya da bir karar kayda geçmemiş | hook'ların yazdığının aynısını yazar |
+| `ledger list` · `ledger promote` | oturum başında bekleyen kararlar olduğu yazıyor | yakalanan karar ya kalıcı bir kayda dönüşür ya da elenir |
+| `doctor` | bir tuhaflık sezince ilk iş; bir de kurulumdan ve güncellemeden sonra | hangi parçanın sessizce durduğunu söyleyen tek yer |
+| `rules packs` · `add` · `lock` · `check` · `guard add` | işin değişti ve yeni bir kural grubu işine yarayacak, Hard-Rules'u düzenledin, kural kontrolü FAIL verdi ya da bir kuralın gerçekten uygulanması lazım | dosyada yazan kural tavsiyedir, her tool call'a bakan guard ise uygular |
+| `setup --plan` · `--apply <id>` | yeni bir bilgisayar ya da araç, bir güncelleme, kurallarda bir değişiklik | sen planı okumadan hiçbir şey yazılmaz |
+| `update --plan` | yeni sürüm var mı diye bakmak istedin | telemetri de otomatik güncelleme de yok |
+| `config [<key>]` | bir script'e vault'un yolu lazım ya da bir hook yanlış klasöre bakıyor | her bilgisayarda tek kaynak, hiçbir yere elle yol yazılmaz |
+| `records` | doctor'ın `auth` kontrolü hata veriyor; normalde hook'lar çalıştırır | kayıtlar öbür bilgisayarına ulaşır, kendi commit'lerin yine senin onayını bekler |
+| `flush` · `compile` | flush uyarısı çıktı ya da bir günün notu eksik; normalde ikisini de hook'lar çalıştırır | flush edilmeyen oturum hiç hatırlanmaz |
+| `post-bash --backfill <since>` | ajan olmadan, terminalde commit attın | her commit, sebebini anlatan metniyle vault'a girer |
+| `hubs` | yeni bir nota `00-MOC-Root` üzerinden henüz ulaşılamıyor | bu sayfalar klasörlere bakılarak yazılır, elle tutulmaz |
+| `usage` | bir ayın kaça geldiğini proje proje ya da 5 saatlik dilimlerle görmek istiyorsun | bilgisayarındaki transcript'lerden okunur, hiçbir yere gönderilmez |
+| `mcp` | uygulaman MCP konuşuyor ama hook çalıştırmıyor; `setup` kaydını yapar | shell'i olmayan uygulamalar da aynı index'i ve kod haritasını kullanır |
+| `hook <event>` | elle çalıştırılmaz, `setup` her aracı buna bağlar | bütün araçlar tek binary ile aynı vault'u kullanır |
+| `--version` | kurulumdan ya da güncellemeden sonra, bir de hata bildirirken | aramanın (SQLite FTS5) çalışıp çalışmadığını da söyler |

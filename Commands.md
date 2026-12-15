@@ -22,7 +22,7 @@ is the README's Commands table; a change to it lands in the repository first.
 | `note log` · `note decision` | your harness runs no hooks, or the capture missed a decision | the same write-back the hooks do |
 | `ledger list` · `ledger promote` | the session start says decisions are waiting | a raw capture becomes a decision record, or is ruled out |
 | `doctor` | first, whenever something seems off; after setup or an update | the one place that says which part went quiet |
-| `rules lock` · `check` · `guard add` | you edited Hard-Rules, the rules check failed, or a rule needs enforcing | a rule in a file is advice; a guard on every tool call is enforcement |
+| `rules packs` · `add` · `lock` · `check` · `guard add` | your work changed and a rule group fits it now, you edited Hard-Rules, the rules check failed, or a rule needs enforcing | a rule in a file is advice; a guard on every tool call is enforcement |
 | `setup --plan` · `--apply <id>` | a new machine or harness, an update, a rules change | nothing is written before you have read the plan |
 | `update --plan` | you choose to check for a new version | no telemetry and no auto-update |
 | `config [<key>]` | a script needs the vault path, or a hook uses the wrong folder | one source per machine, no hard-coded paths |
